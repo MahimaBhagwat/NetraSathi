@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.pyc
+.env
+*.egg-info/
+venv/
+.venv/
+
+# Backend data dirs
+uploads/
+corrected/
+results/
+answer_keys/
+audit_logs/
+debug/
+*.wav
+*.mp3
+
+# Node / Expo
+node_modules/
+.expo/
+dist/
+web-build/
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+*.orig.*
+
+# OS
+.DS_Store
+Thumbs.db

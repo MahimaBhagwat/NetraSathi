@@ -1,0 +1,112 @@
+{
+  "REPEAT_QUESTION": {
+    "keywords": ["repeat", "again", "say again", "once more", "replay", "read again"],
+    "patterns": [
+      "repeat (the |this |that )?(question|one)?",
+      "can you repeat",
+      "say (that |it |this )?again",
+      "read (it |that |the question )?again",
+      "what (did you say|was the question)",
+      "i (didn't|did not|couldn't|could not) (hear|understand)"
+    ]
+  },
+  "NEXT_QUESTION": {
+    "keywords": ["next", "move on", "continue", "proceed"],
+    "patterns": [
+      "next (question)?",
+      "move (on|forward|ahead)",
+      "go (to )?next",
+      "continue",
+      "proceed"
+    ]
+  },
+  "PREVIOUS_QUESTION": {
+    "keywords": ["previous", "back", "before", "last", "go back"],
+    "patterns": [
+      "previous (question)?",
+      "go back",
+      "last question",
+      "before (this|that)?",
+      "one (step )?back"
+    ]
+  },
+  "GO_TO_QUESTION": {
+    "keywords": ["go to", "jump to", "question number", "navigate to"],
+    "patterns": [
+      "go to question (number )?",
+      "jump to question (number )?",
+      "navigate to question (number )?",
+      "question (number )?\\d+"
+    ]
+  },
+  "START_ANSWER": {
+    "keywords": ["start", "begin", "ready", "answer now", "i'll answer"],
+    "patterns": [
+      "start (my |the )?(answer|answering)",
+      "begin (my |the )?(answer|answering)",
+      "i('m| am) ready",
+      "ready to answer",
+      "i('ll| will) answer (now)?",
+      "record (my )?(answer|response)"
+    ]
+  },
+  "STOP_ANSWER": {
+    "keywords": ["stop", "done", "finished", "complete", "end answer"],
+    "patterns": [
+      "stop (recording|answer|answering)?",
+      "i('m| am) done",
+      "i('ve| have) finished",
+      "that('s| is) (my answer|all|it)",
+      "end (my )?(answer|recording)",
+      "complete(d)?"
+    ]
+  },
+  "CHANGE_ANSWER": {
+  "keywords": ["change", "modify", "edit", "redo", "different answer", "wrong answer", "correct my", "update my answer"],
+    "patterns": [
+      "change (my )?(answer|response)( for question (number )?)?",
+      "modify (my )?(answer|response)",
+      "i want to change",
+      "different answer",
+      "redo (question (number )?)?",
+      "let me (try |answer )?again",
+      "i (said|gave) (the )?wrong (answer)?",
+      "that('s| is| was) (wrong|incorrect|not right)",
+      "correct (my )?(answer|that|it)",
+      "update (my )?(answer|response)"
+    ]
+  },
+  "SKIP_QUESTION": {
+    "keywords": ["skip", "pass", "leave", "next one", "move past"],
+    "patterns": [
+      "skip (this |the )?(question|one)?",
+      "pass (this |the )?(question|one)?",
+      "leave (this |it |the question )?for (now|later)",
+      "move past (this|it)?",
+      "i don't know (this one)?",
+      "come back (to this|later)"
+    ]
+  },
+  "SUBMIT_EXAM": {
+    "keywords": ["submit", "finish exam", "done with exam", "end exam"],
+    "patterns": [
+      "submit (my |the )?(exam|test|paper)?",
+      "finish (the |my )?(exam|test)",
+      "end (the |my )?(exam|test)",
+      "i('m| am) done with (the |my )?(exam|test)",
+      "final submission",
+      "submit (and )?finish"
+    ]
+  },
+  "PAUSE": {
+    "keywords": ["wait", "pause", "hold on", "one moment", "give me time"],
+    "patterns": [
+      "wait (a moment|a minute|please)?",
+      "pause (please)?",
+      "hold on",
+      "one (moment|minute|second)",
+      "give me (a moment|a minute|some time|time)",
+      "i need (a moment|a minute|some time|more time)"
+    ]
+  }
+}
